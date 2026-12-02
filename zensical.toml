@@ -2,7 +2,7 @@
 site_name = "TestArrowItems"
 site_url = "https://richelbilderbeek.github.io/TestArrowItems/"
 repo_url = "https://github.com/richelbilderbeek/TestArrowItems"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
